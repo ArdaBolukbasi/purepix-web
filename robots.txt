@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://purepix.com.tr/sitemap.xml
